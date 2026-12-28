@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-English
+  m_EditorClassIdentifier:
+  m_GroupName: Localization-Assets-English
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 1a45c267f3d3f2648aba8aa5eaa03daa
+  m_SerializeEntries:
+  - m_GUID: 8ccabf80c19de6e47ad26d245ab683f2
+    m_Address: FredokaOne-Regular SDF
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: 0fb3b32fbec23fd45b92afbc50d048c5, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 31bc33524f4766043b12fbe8fe971798, type: 2}
+    - {fileID: 11400000, guid: 5f5466442cb804d4d8c4c495ebcf1222, type: 2}
+    - {fileID: 11400000, guid: 1d0d1df2762a96f4bb533518acc94aef, type: 2}

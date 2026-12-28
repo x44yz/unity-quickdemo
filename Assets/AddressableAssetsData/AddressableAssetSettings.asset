@@ -44,8 +44,16 @@ MonoBehaviour:
   m_BuildAddressablesWithPlayerBuild: 2
   m_overridePlayerVersion: 
   m_GroupAssets:
+  - {fileID: 11400000, guid: 84c9f1d568f425a4b8efba2acf6601b5, type: 2}
+  - {fileID: 11400000, guid: b496f566ca908ca4c96d0394ab730c20, type: 2}
+  - {fileID: 11400000, guid: 16165955d8f98384f8fa2e0997ce670b, type: 2}
+  - {fileID: 11400000, guid: da75f1027a2c9c1458fd7d73fcb98285, type: 2}
   - {fileID: 11400000, guid: a1a3d6c46ab056d4fb6b0cac97c3bd43, type: 2}
   - {fileID: 11400000, guid: fba28dcf271534e41a5770b7366f2d03, type: 2}
+  - {fileID: 11400000, guid: be28b58729e626b4dbb7541b86afd782, type: 2}
+  - {fileID: 11400000, guid: 480e37bb016c57742a7a5769178e1fa1, type: 2}
+  - {fileID: 11400000, guid: 7d6554b7aa826054f8548179c30a8a6c, type: 2}
+  - {fileID: 11400000, guid: 504b04701611c8b448a132ff294c60cc, type: 2}
   m_BuildSettings:
     m_CompileScriptsInVirtualMode: 0
     m_CleanupStreamingAssetsAfterBuilds: 1
@@ -89,6 +97,10 @@ MonoBehaviour:
     - default
     - audios
     - items
+    - Locale
+    - Locale-en
+    - Locale-zh-Hans
+    - Preload
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 7765a1b67e835c24b8a292d7bda88fe6, type: 2}
